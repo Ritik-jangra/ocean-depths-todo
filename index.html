@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ocean Depths Productivity</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Roboto&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Floating bubbles -->
+  <div class="bubbles" id="bubbles"></div>
+
+  <!-- Header -->
+  <header>
+    <h1>Ocean Depths Productivity</h1>
+    <div class="daily-quote" id="dailyQuote">🌊 Dive Deep: "Make waves every day!"</div>
+    <input type="text" id="searchInput" placeholder="Search tasks or notes...">
+  </header>
+
+  <!-- Tasks Section -->
+  <section class="tasks-section">
+    <h2>Tasks</h2>
+    <div class="task-input">
+      <input type="text" id="taskInput" placeholder="Enter a new task">
+      <select id="prioritySelect">
+        <option value="Low">Low</option>
+        <option value="Medium" selected>Medium</option>
+        <option value="High">High</option>
+      </select>
+      <input type="date" id="dueDate">
+      <button id="addTaskBtn" class="btn">Add Task</button>
+    </div>
+    <ul id="taskList"></ul>
+  </section>
+
+  <!-- Notes Section -->
+  <section class="notes-section">
+    <h2>Notes</h2>
+    <div class="note-input">
+      <textarea id="noteInput" placeholder="Write a new note"></textarea>
+      <select id="noteColor">
+        <option value="#33ccff">Turquoise</option>
+        <option value="#66ffff" selected>Cyan</option>
+        <option value="#00ffff">Aqua</option>
+      </select>
+      <button id="addNoteBtn" class="btn">Add Note</button>
+    </div>
+    <div id="notesContainer" class="notes"></div>
+  </section>
+
+  <!-- Progress Tracker -->
+  <div class="progress-container">
+    <div class="progress-circle" id="progressCircle">
+      <div class="center" id="progressText">0%</div>
+    </div>
+  </div>
+
+  <!-- Achievements Section -->
+  <section class="achievements-section">
+    <h2>Achievements</h2>
+    <div id="achievementsContainer" class="achievements"></div>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
